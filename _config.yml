@@ -1,174 +1,42 @@
-# Site
-repository: sproogen/resume-theme
-favicon: images/favicon.ico
+#
+# Site configuration (layout adapted from alrojo.github.io / Jekyll Now)
+#
 
-# Content configuration version
-version: 2
-
-# Personal info
+# Name and short description (displayed in the header)
 name: Benjamin Ekow Attabra
-title: KNUST Undergrad | YARA Research Fellow '25 | Claude Campus Ambassador '26
-email: beattabra@st.knust.edu.gh
-email_title: E-mail
-website: attabeezy.github.io
-website_title: portfolio website
+description: Efficient ML Researcher
 
-# Dark Mode (true/false/never/manual)
-darkmode: manual
+# Profile picture (shown in the About section)
+avatar: /images/profile.jpg
 
-# Social links
-# twitter_username: benattabra
-github_username:  attabeezy
-# stackoverflow_username: "27450700"
-# dribbble_username: jekyll
-# flickr_username: jekyll
-# instagram_username: attabeezy
-linkedin_username: ben-attabra
-# xing_username: jekyll
-# pinterest_username: jekyll
-# youtube_username: globalmtb
-# googleplus_username: +jekyll
-orcid_username: 0009-0008-6963-5422
+# Contact / profile links used on the homepage
+email: benjaminekowattabra@gmail.com
+github: attabeezy
+linkedin: ben-attabra
+orcid: 0009-0008-6963-5422
+researchgate: https://www.researchgate.net/profile/Benjamin-Attabra/research
+resume: /beattabra_resume.pdf
 
-# Additional icon links
-additional_links:
-- title: resume
-  icon: fas fa-file
-  url: https://drive.google.com/file/d/1SXZvlbU--rwxebfkofgMz0Dtjewtm3TG/view?usp=sharing
+# Google Analytics tracking code (leave empty to disable)
+google_analytics:
 
-# - title: another link
-#   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&m=free)
-#   url: Link url (eg. https://google.com)
+url: https://attabeezy.github.io
+baseurl: ""
 
-# Google Analytics and Tag Manager
-# Using more than one of these may cause issues with reporting
-# gtm: "GTM-0000000"
-# gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
-
-# About Section
-about_title: About Me
-about_profile_image: images/profile.jpg
-about_content: | # this will include new lines to allow paragraphs
-  I am an undergraduate at the Kwame Nkrumah University of Science and Technology studying [Telecom Engineering](https://teleng.knust.edu.gh/) in the [Faculty of Electrical and Computer Engineering](https://coe.knust.edu.gh/faculties/faculty-electrical-computer-engineering) under the mentorship of [Dr. Francisca Adoma Acheampong](https://webapps.knust.edu.gh/staff/dirsearch/profile/summary/fb34c7d09958.html). 
-  
-  I have interests in Machine Learning and Quant Finance, focusing on the application of machine learning techniques for problem-solving. Furthermore, I have experience in applying mathematical modeling to predict market capitalization and identify arbitrage betting opportunities. [ResearchGate](https://www.researchgate.net/profile/Benjamin-Attabra/research)
-
-content:
-  - title: Projects # Title for the section
-    layout: cards # Type of content section (list/text/cards)
-    content:
-      - layout: top-middle
-        border: weak
-        title: AgentDataset
-        link_text: https://github.com/attabeezy/agentdataset
-        description: |
-          An autonomous agentic pipeline that transforms static PDF reports into high-fidelity synthetic datasets with verifiable DataCards. Serving as a Synthetic Data Factory for Africa.
-      - layout: top-middle
-        border: weak
-        title: Sequential Credit Risk Modelling in Data-constrained Environments
-        link_text: https://github.com/attabeezy/seqcredit-model
-        quote: >
-          Cause if you ain't doing what you love it's only you to blame
-        description: |
-          Credit-risk prediction built around temporal feature engineering and sequential deep learning on mobile money transaction histories (per-user sequences). Includes multiple baseline and sequence models — LR, XGBoost, RF, LightGBM, LSTM, and Hybrid LSTM — with tooling for 5-fold CV benchmarking, feature ablations, and hyperparameter tuning. Focused on financial inclusion in data-constrained environments.
-      - layout: top-middle
-        border: weak
-        title: EdgeTutor
-        link_text: https://github.com/attabeezy/edge-tutor
-        quote: >
-          Call my unborn son and tell him that's the mission
-        description: |
-          Offline, on-device RAG tutoring assistant for Android, built for first-year engineering students at KNUST to query textbooks without internet. Supports PDF/TXT ingestion and retrieval locally, designed to run on ~1 GB RAM devices using lightweight/quantized models (Qwen2.5:0.5b) and an ONNX embedder pipeline. Ships as both a Python MVP prototype and a full Android app in Kotlin/Jetpack Compose.
-      - layout: top-middle
-        border: weak
-        title: PaperGo
-        link_text: https://github.com/attabeezy/papergo
-        quote: >
-          Keep running, keep searching
-        description: |
-          Academic paper aggregator pulling from arXiv, Semantic Scholar, and OpenReview. Streamlines the research process by centralizing access to the latest publications in one place.
-      - layout: top-middle
-        border: weak
-        title: Akan-BPE
-        link_text: https://github.com/attabeezy/akan-bpe
-        description: |
-          Specialized Byte Pair Encoding (BPE) tokenizers for the Akan language to mitigate the "Tokenization Tax" in LLMs. Benchmarked against standard baselines (GPT-2/Llama) to optimize Token Fertility and reduce inference latency for low-resource African languages.
-
-  - title: Papers # Title for the section
-    layout: list # Type of content section (list/text)
-    content:
-      - layout: left
-        title: "2026"
-        description: |
-            **Benjamin Ekow Attabra** (2026). [A tourist guide to ethical artificial intelligence usage](https://ieeexplore.ieee.org/document/11410581). Take this as your tourist guide to the landscape and terrains of ethical AI usage. As AI systems subtly thread themselves into our daily lives, they carry not only impressive capabilities and convenience but also adverse effects. From deciding who is going to get a loan to identifying faces in public domains, AI systems increasingly influence our world and not always for the better. Ethical navigation is about managing those tradeoffs thoughtfully and responsibly.
-
-      - layout: left
-        title: "2023"
-        description: |
-            **Benjamin Ekow Attabra** (2023). [Market Capitalization Forecasting with Annuity Due Models](https://www.researchgate.net/publication/387671507_Market_Capitalization_Forecasting_with_Annuity_Due_Models). This paper presents a mathematical model for estimating the future market capitalization of public companies by adapting the future value of annuity due formula. Using principles from geometric series and compound interest, we demonstrate how this model can provide structured forecasts for company valuations, providing a systematic approach based on established financial mathematics principles.
-
-      - layout: left
-        title: ""
-        description: |
-            **Benjamin Ekow Attabra** (2023). [Mathematical Analysis of Multi-Outcome Sports Betting Arbitrage: A System of Equations Approach](https://www.researchgate.net/publication/387671984_Mathematical_Analysis_of_Multi-Outcome_Sports_Betting_Arbitrage_A_System_of_Equations_Approach). This paper introduces a mathematical framework for identifying arbitrage opportunities in three-outcome sports betting markets. By utilizing systems of simultaneous equations, we develop a method for optimal stake allocation across bookmakers.
-
-  - title: Experience
-    layout: list
-    content:
-      - layout: left
-        title: Research Fellow
-        caption: May 2025 – Present
-        description: |
-          **Young Africans Research Academy**
-          Selected as 1 of 10 fellows from 600+ applicants for a competitive pan-African research fellowship. Completed training in research design, literature review, data collection, quantitative & qualitative analysis, and academic writing. Preparing independent research on Sequential Deep Learning for Credit Risk Modelling in Data-Constrained Environments, with emphasis on financial inclusion and applied AI.
-      - layout: left
-        title: Co-Founder & Co-President
-        caption: Jan 2025 – Present
-        description: |
-          **Claude Builder Club @ KNUST**
-          Co-managed fiscal allocation for API procurement and computational resources for LLM development. Directed deployment of Claude-based prompt engineering frameworks and evaluation benchmarks. Coordinated technical resources and sandbox logistics for club-wide AI hackathons.
-      - layout: left
-        title: Treasurer
-        caption: Aug 2025 – Present
-        description: |
-          **IEEE KNUST ComSoc Student Branch**
-          Managed and reconciled all Branch finances and accounts, ensuring strict adherence to IEEE compliance policies. Chaired the Fundraising Committee, generating project revenue and securing external sponsorships to support Branch operations. Directed strategic budget allocation across the Executive Committee for key events and project initiatives.
-      - layout: left
-        title: Trade & Tech Committee Deputy Chair
-        caption: Sep 2025 – Present
-        description: |
-          **Ghana Engineering Students Association**
-          Appointed under the GESA Constitution to co-lead the TRATECH Committee, tasked with promoting trade, technology, and innovation development among engineering students. Assists in reviewing, refining, and implementing innovative student projects, fostering entrepreneurship and applied research across the College of Engineering. Lead Tutor for the GESA Digital School — designed practical curricula for Programming, Machine Learning, and Cybersecurity.
-      - layout: left
-        title: Volunteer
-        caption: Oct 2025
-        description: |
-          **NASA Space Apps Challenge – Kumasi Local Event**
-          Provided tech support for 20+ participants, troubleshooting issues to ensure seamless operation of the 48-hour hackathon. Coordinated pre-event logistics and physical setup, efficiently deploying essential resources — power, internet access, and workstations — for 5+ competing teams.
-      - layout: left
-        title: Quantitative Research
-        caption: Oct 2024
-        description: |
-          **Forage (JPMorgan Chase & Co)**
-          Virtual experience focused on credit risk modelling, analyzing probability of default using dynamic programming. Completed tasks in investment banking fundamentals and quantitative research methods.
-      - layout: left
-        title: Data Analytics Intern
-        caption: Mar 2025
-        description: |
-          **Forage (Quantium)**
-          Virtual experience analyzing transaction datasets to deliver data-driven commercial recommendations and uplift testing for retail strategy.
-
-# Footer
-footer_show_references: false
-# references_title: References on request (Override references text)
-
-# Build settings
-remote_theme: sproogen/resume-theme
+markdown: kramdown
+highlighter: rouge
+permalink: /:title/
 
 sass:
-  sass_dir: _sass
   style: compressed
 
 plugins:
- - jekyll-seo-tag
+  - jekyll-sitemap
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - LICENSE
+  - README.md
+  - vendor
+  - .claude

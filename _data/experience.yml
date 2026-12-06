@@ -1,0 +1,35 @@
+- role: Predoctoral Research Fellow
+  org: Fatima Institute for Global AI Research
+  dates: Dec 2026 – Present
+  summary: Pursue mentored, structured research toward doctoral study with a global community advancing inclusive, ethical, and impactful AI research by researchers from developing countries.
+  image: /media/logos/fatima.png
+
+- role: Research and Teaching Assistant
+  org: Kwame Nkrumah University of Science & Technology
+  dates: Oct 2026 – Present
+  summary: Assist faculty research in machine learning and communication systems. Teaching Assistant for Fundamentals of Data Science, Intro to Python Programming, Engineering Research and Report Writing, Microelectronics, and Applied Electricity.
+  image: /media/logos/knust.png
+
+- role: Research Associate
+  org: Young Africans Research Academy
+  dates: Oct 2026 – Present
+  summary: Contribute to ongoing research building on fellowship work in sequential credit risk modelling, and mentor volunteers through research design, analysis and writing.
+  image: /media/logos/yara.png
+
+- role: Research Engineer (Contract)
+  org: Santana AI
+  dates: Oct 2026 – Nov 2026
+  summary: Built the six-stage backend of an evidence-based reporting platform, with claim-to-source traceability, contradiction handling, immutable evidence snapshots, and resumable transactional workers.
+  image: /media/logos/santana.png
+
+- role: Research Fellow
+  org: Young Africans Research Academy
+  dates: May 2025 – Sep 2026
+  summary: 1 of 10 fellows chosen from over 600 applicants for training in research design, literature review, and quantitative and qualitative analysis.
+  image: /media/logos/yara.png
+
+- role: Research Intern
+  org: Virtual InfoSec Africa Cybersecurity Lab, KNUST
+  dates: Sep – Oct 2024 & 2025
+  summary: Assisted vulnerability assessments and penetration tests; identified, documented and prioritized security gaps for remediation.
+  image: /media/logos/via.png

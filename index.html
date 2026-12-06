@@ -1,0 +1,103 @@
+---
+layout: default
+---
+
+<h3>About</h3>
+
+<div class="about">
+  <img src="{{ site.avatar | relative_url }}" alt="{{ site.name }}" />
+  <p><b>I am a Telecommunication Engineering undergraduate at the Kwame Nkrumah University of Science and Technology (KNUST), working on efficient machine learning.</b>
+  I study language and sequence models that stay accurate and calibrated under tight memory, compute, and data budgets: how tokenization, quantization, pruning, and inference-system design change model behavior, and how techniques proven at the extreme edge transfer upward to larger hardware.
+  My undergraduate thesis, an edge intelligent tutor for on-device learning, is advised by <a href="https://webapps.knust.edu.gh/staff/dirsearch/profile/summary/fb34c7d09958.html">Dr. Francisca Adoma Acheampong</a>.
+  Claude Campus Ambassador 2026, YARA Research Fellow 2025, and 2&times; NASA Space Apps Kumasi award winner.</p>
+</div>
+
+<a class="link" href="mailto:{{ site.email }}" style="background: #4daf4a;">{{ site.email }}</a>
+<a class="link" href="{{ site.resume | relative_url }}" style="background: #984ea3;">CV</a>
+<a class="link" href="https://github.com/{{ site.github }}" style="background: #0E53A7;">GitHub</a>
+<a class="link" href="https://www.linkedin.com/in/{{ site.linkedin }}/" style="background: #999999;">LinkedIn</a>
+<a class="link" href="{{ site.researchgate }}" style="background: #00ccbb;">ResearchGate</a>
+<a class="link" href="https://orcid.org/{{ site.orcid }}" style="background: #a6ce39;">ORCID</a>
+
+<hr>
+
+<a id="publications"></a>
+<h3>Publications</h3>
+
+{% for publication in site.posts %}
+  {% if publication.type == "paper" %}
+  <div class="publication">
+    <img src="{{ publication.image | default: '/media/dummywhite.jpg' | relative_url }}" alt="" />
+    <p>
+      <b><a class="pub-title" href="{{ publication.link }}">{{ publication.title }}</a></b>
+      <br>
+      {{ publication.author }}
+      <br>
+      {{ publication.journal }}, {{ publication.year }}<br>
+
+      {% if publication.pdf %}<a class="link" href="{{ publication.pdf }}" style="background: #4daf4a;">PDF</a>{% endif %}
+      {% if publication.link %}<a class="link" href="{{ publication.link }}" style="background: #984ea3;">Paper</a>{% endif %}
+      <a class="link" href="{{ publication.url | relative_url }}" style="background: #d94801;">Abstract</a>
+      {% if publication.bibtex %}<a class="link" href="{{ publication.bibtex }}" style="background: #e41a1c;">Bibtex</a>{% endif %}
+      {% if publication.code %}<a class="link" href="{{ publication.code }}" style="background: #0E53A7;">Code</a>{% endif %}
+    </p>
+  </div>
+  {% endif %}
+{% endfor %}
+
+<hr>
+
+<a id="projects"></a>
+<h3>Research Projects</h3>
+
+{% for project in site.data.projects %}
+<div class="publication">
+  {% if project.image %}<img src="{{ project.image | relative_url }}" alt="" />{% endif %}
+  <p>
+    <b><a class="pub-title" href="{{ project.code }}">{{ project.title }}</a></b> <span class="stack">{{ project.stack }}</span>
+    <br>
+    <i>{{ project.note }}</i>
+    <br>
+    {{ project.summary }}
+    <br>
+    {% if project.code %}<a class="link" href="{{ project.code }}" style="background: #0E53A7;">Code</a>{% endif %}
+    {% if project.website %}<a class="link" href="{{ project.website }}" style="background: #d94801;">Website</a>{% endif %}
+  </p>
+</div>
+{% endfor %}
+
+<hr>
+
+<a id="experience"></a>
+<h3>Research Experience</h3>
+
+{% for item in site.data.experience %}
+<div class="publication">
+  {% if item.image %}<img src="{{ item.image | relative_url }}" alt="" />{% endif %}
+  <p>
+    <b class="pub-title">{{ item.role }}</b>, {{ item.org }}
+    <br>
+    {{ item.dates }}
+    <br>
+    {{ item.summary }}
+  </p>
+</div>
+{% endfor %}
+
+<hr>
+
+<a id="leadership"></a>
+<h3>Leadership &amp; Service</h3>
+
+{% for item in site.data.leadership %}
+<div class="publication">
+  {% if item.image %}<img src="{{ item.image | relative_url }}" alt="" />{% endif %}
+  <p>
+    <b class="pub-title">{{ item.role }}</b>, {{ item.org }}
+    <br>
+    {{ item.dates }}
+    <br>
+    {{ item.summary }}
+  </p>
+</div>
+{% endfor %}

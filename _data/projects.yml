@@ -1,0 +1,20 @@
+- title: EdgeTutor
+  image: /media/logos/knust.png
+  stack: PyTorch, ONNX, MNN-LLM, Hugging Face
+  note: Undergraduate thesis, advised by Dr. Francisca Adoma Acheampong. Under review at Applied Soft Computing.
+  summary: Offline retrieval-augmented tutoring assistant for Android that runs ingestion, retrieval and generation entirely on-device for first-year KNUST engineering students. Fits a 4-bit quantized Qwen3.5:0.8b model and an embedder in about 1 GB of runtime memory; fine-tuning raised adherence to the target explanation-and-guiding-question format by 125%.
+  code: https://github.com/attabeezy/edge-tutor
+
+- title: SeqCredit
+  image: /media/logos/yara.png
+  stack: TensorFlow, PySpark/Databricks
+  note: YARA Research Fellowship. Under review at AI4TimeSeries @ AAAI-27.
+  summary: Behavioral credit scoring from mobile-money transaction histories, a controlled study on 25,625 borrowers and 3.92M transactions with Telecel Ghana data. A 21-feature dictionary lifted logistic regression average precision from 0.0811 to 0.1014; a GRU reached the best ROC-AUC (0.6787), and shuffling event order cut its average precision by 37%.
+  code: https://github.com/attabeezy/seqcredit
+
+- title: IBN-LLM
+  image: /media/logos/knust.png
+  stack: Mininet, Ryu SDN Controller, OpenRouter API
+  note: Advised by Ing. Isaac Kweku Boakye. Under review at IEEE VCC.
+  summary: LLM pipeline translating plain-English requests into flow rules across four SDN controllers (Ryu, ONOS, OpenDaylight, Floodlight), reaching 0.611–0.890 field-level soft-match with few-shot examples. A symbolic rule-conflict detector reached F1 0.976 on IBNBench with zero false positives.
+  code: https://github.com/attabeezy/ibn-llm

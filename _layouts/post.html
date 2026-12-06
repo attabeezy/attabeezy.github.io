@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<div class="post">
+  <header class="post-header">
+    <h1>{{ page.title }}</h1>
+    <p class="meta">{{ page.author }}{% if page.journal %} • {{ page.journal }}{% endif %}{% if page.year %}, {{ page.year }}{% endif %}</p>
+  </header>
+
+  <article class="post-content">
+  {{ content }}
+  {% if page.link %}<p><a class="link" href="{{ page.link }}" style="background: #984ea3;">Read the paper</a></p>{% endif %}
+  </article>
+</div>
