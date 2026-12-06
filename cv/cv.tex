@@ -1,0 +1,227 @@
+% CV of Benjamin Ekow Attabra.
+% Rebuilds the layout of the published CV (beattabra_resume.pdf).
+% Build:  cd cv && latexmk -pdf cv.tex && cp cv.pdf ../beattabra_resume.pdf
+\RequirePackage{fix-cm} % lets the math symbol (2$\times$) scale to 12.2pt
+\documentclass[11pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage[left=0.6in,right=0.6in,top=0.5in,bottom=0.5in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\hyphenpenalty=10000   % never hyphenate words
+\exhyphenpenalty=10000 % never break after an explicit hyphen
+\sloppy                % allow loose lines rather than overfull ones
+
+% Body text: 12.2pt Times on a 12.6pt baseline.
+\newcommand{\bodysize}{\fontsize{12.2pt}{12.6pt}\selectfont}
+\AtBeginDocument{\bodysize}
+
+% ---------------------------------------------------------------- layout --
+
+\makeatletter
+% Section heading: 13pt bold, full-width 0.5pt rule 8.75pt below the baseline.
+\newcommand{\cvsection}[1]{%
+  \par\addvspace{9.4pt}%
+  {\fontsize{13pt}{12.6pt}\selectfont\bfseries\noindent
+   \rlap{\smash{\rule[-9pt]{\linewidth}{0.5pt}}}#1\par}%
+  \nopagebreak\addvspace{13.3pt}}
+
+% An entry is kept on one page. Space after a trailing list (1pt) is carried
+% outside the box so the spacing rules below still apply.
+\newenvironment{cventry}
+  {\par\vtop\bgroup}
+  {\par\xdef\cv@tail{\the\lastskip}\removelastskip
+   \xdef\cv@depth{\the\prevdepth}\egroup
+   \prevdepth=\cv@depth\relax
+   \addvspace{\cv@tail}}
+
+% Gap between two entries in the same section.
+\newcommand{\entrygap}{\par\vspace{12pt}}
+
+% "Left text            right text" on one line.
+\newcommand{\lr}[2]{#1\hfill#2\par}
+\makeatother
+
+% Bullet lists: bullet 4.25pt in, text at 14pt, 1pt above and below.
+\setlist[itemize]{label=\textbullet, leftmargin=14pt, labelsep=5.48pt,
+  labelwidth=4.27pt, align=right, topsep=1pt, partopsep=0pt,
+  itemsep=0pt, parsep=0pt}
+
+% ------------------------------------------------------------- document --
+
+\begin{document}
+
+{\fontsize{23pt}{23pt}\selectfont\bfseries Benjamin Ekow Attabra\par}
+\vspace{3.34pt}
+{\lineskiplimit=-\maxdimen % fixed gap even though the name has descenders
+\lr{\href{mailto:benjaminekowattabra@gmail.com}{benjaminekowattabra@gmail.com}}
+   {\href{https://www.linkedin.com/in/ben-attabra/}{linkedin.com/in/ben-attabra}}
+\lr{\href{https://attabeezy.github.io}{attabeezy.github.io}}
+   {42 Residency Dr, New Abirem - E/R, Ghana}}
+
+%--------------------------------------------------------------------------
+\cvsection{Research Interests}
+\begin{itemize}
+  \item \textbf{Efficient ML:} Efficient and reliable language and sequence models that stay accurate and calibrated under tight memory, compute, and data budgets. I study how tokenization, quantization, pruning, and inference-system design change model behavior, and how techniques proven at the extreme edge transfer upward to larger hardware.
+\end{itemize}
+
+%--------------------------------------------------------------------------
+\cvsection{Education}
+\begin{cventry}
+\lr{\textbf{Kwame Nkrumah University of Science \& Technology}}{Ghana}
+\lr{BSc. Telecommunication Engineering, Second Class Upper}{Jan 2023 -- Sep 2026}
+\begin{itemize}
+  \item Undergraduate thesis: \textit{Edge intelligent tutor for on-device learning}, advised by Dr. Francisca Adoma Acheampong.
+  \item Honors: Claude Campus Ambassador 2026; YARA Research Fellow 2025; 2$\times$ NASA Space Apps Kumasi Award Winner (Local Impact, Best Use of Science).
+\end{itemize}
+\end{cventry}
+
+%--------------------------------------------------------------------------
+\cvsection{Publications}
+\begin{cventry}
+\textbf{Akan-BPE: Reducing the Tokenization Tax through Regime-Specific Subword Modeling}\par
+IEEE ICAST 2026 (Accepted)\par
+% "by ~47\%" is kept as in the original PDF, where the tie prints as a space.
+Advised by Dr. Justice Owusu Agyemang. Trained ASR/TTS and mixed BPE tokenizers for Akan and benchmarked fertility; cut sequence length by ~47\% against multilingual baselines, using a tokenizer router. \href{https://drive.google.com/file/d/16FX8UZIPOhrTqM0H05kib9lW6E-Croih/view?usp=sharing}{[\textit{Link}]}\par
+\end{cventry}
+\entrygap
+\begin{cventry}
+\textbf{STAR-RIS-Assisted Integrated Sensing and Covert Communication via Ambiguity-Domain Signal Hiding and Temporal Phase Randomization}\par
+IEEE ICAST 2026 (Accepted)\par
+A STAR-RIS-assisted integrated sensing and covert communication method, presented at IEEE ICAST 2026 in Accra, Ghana. \href{https://drive.google.com/file/d/1dUAWBCmheH0KbYGMzEShaSn65jhRZ8NM/view?usp=sharing}{[\textit{Link}]}\par
+\end{cventry}
+\entrygap
+\begin{cventry}
+\textbf{A Tourist Guide to Ethical Artificial Intelligence Usage}\par
+IEEE Potentials Magazine (Published)\par
+Practical guide for AI builders; covers the key landmarks of ethical AI, common pitfalls such as bias and privacy violations, and the responsible development practices set out by relevant bodies. \href{https://ieeexplore.ieee.org/document/11410581}{[\textit{Link}]}\par
+\end{cventry}
+
+%--------------------------------------------------------------------------
+\cvsection{Research Projects}
+\begin{cventry}
+\textbf{EdgeTutor}\par
+PyTorch, ONNX, MNN-LLM, HuggingFace\par
+Undergraduate thesis, advised by Dr. Francisca Adoma Acheampong. Under review at Applied Soft Computing\par
+\begin{itemize}
+  \item Efficient on-device language-model inference: offline retrieval-augmented tutoring assistant for Android, built for first-year KNUST engineering students; PDF/TXT ingestion, retrieval, and generation run entirely on the device.
+  \item Fits a 4-bit quantized Qwen3.5:0.8b model and an embedder within about 1 GB of runtime memory using 4-bit quantization and LoRA; ships both a Python MVP for prototyping and a full Android app.
+  \item Fine-tuning on a curated four-subject teaching set raised adherence to the target short-explanation-and-guiding-question format by 125\%; evaluated textbook retrieval on separate calibration and test sets, compared scoring rules, and reported a similarity-score failure candidly.
+\end{itemize}
+\end{cventry}
+\entrygap
+\begin{cventry}
+\textbf{SeqCredit}\par
+Jupyter, TensorFlow, PySpark/Databricks\par
+YARA Research Fellowship. Under review at AI4TimeSeries @ AAAI-27\par
+\begin{itemize}
+  \item End-to-end behavioral credit scoring pipeline that turns mobile-money transaction histories into pre-loan aggregate and sequential representations; controlled study on 25,625 borrowers and 3.92 million timestamped transactions with Telecel Ghana data.
+  \item A consolidated 21-feature dictionary raised a lightweight logistic regression's average precision from 0.0811 to 0.1014, while the GRU reached the highest ROC-AUC (0.6787) at a fraction of the compute; shuffling event order cut the GRU's average precision by 37\%, and calibration brought Brier scores to 0.038--0.039.
+\end{itemize}
+\end{cventry}
+\entrygap
+\begin{cventry}
+\textbf{IBN-LLM}\par
+Mininet, Ryu SDN Controller, OpenRouter API\par
+Advised by Ing. Isaac Kweku Boakye. Under review at IEEE VCC\par
+\begin{itemize}
+  \item LLM pipeline that translates plain-English requests into flow rules across four SDN controllers (Ryu, ONOS, OpenDaylight, Floodlight); 0.611 to 0.890 field-level soft-match with few-shot examples.
+  \item Paired the model with a symbolic rule-conflict detector on IBNBench across 234 rule pairs, reaching F1 0.976 with zero false positives and sub-millisecond latency.
+\end{itemize}
+\end{cventry}
+
+%--------------------------------------------------------------------------
+\cvsection{Research Experience}
+\begin{cventry}
+\lr{\textbf{Kwame Nkrumah University of Science \& Technology}}{Kumasi, Ghana}
+\lr{Research and Teaching Assistant}{Oct 2026 -- Present}
+\begin{itemize}
+  \item \textbf{Research:} Assist faculty research in machine learning and communication systems.
+  \item \textbf{Teaching:} Teaching Assistant for Fundamentals of Data Science, Intro to Python Programming, Engineering Research and Report Writing, Microelectronics, and Applied Electricity.
+\end{itemize}
+\end{cventry}
+\entrygap
+\begin{cventry}
+\lr{\textbf{Santana AI}}{Remote}
+\lr{Research Engineer (Contract)}{Oct 2026 -- Nov 2026}
+\begin{itemize}
+  \item \textbf{Pipeline:} Built the backend for an evidence-based reporting platform, implementing all six stages from research planning to evidence synthesis.
+  \item \textbf{Auditability:} Built claim-to-source traceability, contradiction handling, and immutable evidence snapshots; added resumable workers and transactional workflows for dependable reporting runs.
+\end{itemize}
+\end{cventry}
+\entrygap
+\begin{cventry}
+\lr{\textbf{Young Africans Research Academy}}{Accra, Ghana}
+\lr{Research Associate}{Oct 2026 -- Present}
+\begin{itemize}
+  \item \textbf{Research:} Contribute to ongoing research, building on fellowship work in sequential credit risk modelling.
+  \item \textbf{Mentorship:} Mentor volunteers through research design, analysis, and writing.
+\end{itemize}
+\lr{Research Fellow}{May 2025 -- Sep 2026}
+\begin{itemize}
+  \item \textbf{Training:} 1 of 10 fellows chosen from over 600 applicants (under 2\% acceptance) for training in research design, literature review, and quantitative and qualitative analysis.
+\end{itemize}
+\end{cventry}
+\entrygap
+\begin{cventry}
+\lr{\textbf{Virtual InfoSec Africa Cybersecurity Lab, KNUST}}{Kumasi, Ghana}
+\lr{Research Intern}{Sep -- Oct 2024 \& 2025}
+\begin{itemize}
+  \item \textbf{Security Analysis:} Assisted vulnerability assessments and penetration tests; identified, documented, and prioritized security gaps for remediation.
+\end{itemize}
+\end{cventry}
+
+%--------------------------------------------------------------------------
+\cvsection{Skills}
+\begin{itemize}
+  \item \textbf{Languages:} Python, Kotlin, MATLAB
+  \item \textbf{ML and Data:} PyTorch, TensorFlow, Scikit-Learn, XGBoost, Hugging Face, Pandas
+  \item \textbf{Efficiency and Systems:} 4-bit quantization, LoRA, ONNX export, MNN-LLM, PySpark/Databricks, Mininet, SDN controllers (Ryu, ONOS, OpenDaylight, Floodlight)
+  \item \textbf{Certifications:} Machine Learning Specialization (DeepLearning.AI), Data Analytics (Quantium), Quant Research \& Investment Banking (JP Morgan), Ethical Hacking Essentials (Virtual InfoSec)
+\end{itemize}
+
+%--------------------------------------------------------------------------
+\cvsection{Leadership \& Service}
+\begin{cventry}
+\lr{\textbf{IEEE KNUST ComSoc Student Branch}}{Kumasi, Ghana}
+\lr{Chair}{Sep 2026 -- Present}
+\lr{Treasurer}{Aug 2025 -- Sep 2026}
+\begin{itemize}
+  \item \textbf{Strategy:} Lead the Executive Committee, set the annual calendar and strategic direction, and represent the branch to the IEEE Section and Region.
+  \item \textbf{Fundraising:} Raised \textbf{\$15,000} in external sponsorship through grant proposals and managed Executive Committee budgets.
+\end{itemize}
+\end{cventry}
+\entrygap
+\begin{cventry}
+\lr{\textbf{Claude Builder Club @ KNUST}}{Kumasi, Ghana}
+\lr{Co-Founder \& Co-President}{Jan 2026 -- Sep 2026}
+\begin{itemize}
+  \item \textbf{Builders:} Co-founded the club and partnered with Anthropic on technical and non-technical workshops; received \textbf{\$3,450} in funding across the club and ambassador program.
+\end{itemize}
+\end{cventry}
+\entrygap
+\begin{cventry}
+\lr{\textbf{Ghana Engineering Students Association}}{Kumasi, Ghana}
+\lr{Trade \& Tech Committee Deputy Chair}{Sep 2025 -- Sep 2026}
+\begin{itemize}
+  \item \textbf{Teaching:} Lead Tutor of the GESA Digital School across its four tracks: Programming, Machine Learning, Cybersecurity, and IoT.
+\end{itemize}
+\end{cventry}
+
+%--------------------------------------------------------------------------
+\cvsection{Volunteering}
+\begin{cventry}
+\lr{\textbf{STEMx Ghana}}{Ghana}
+\lr{Programs \& Operations Lead}{Oct 2025 -- Present}
+\begin{itemize}
+  \item \textbf{Programs:} Lead the planning and delivery of STEM education programs for students across Ghana, coordinating volunteers and logistics.
+\end{itemize}
+\end{cventry}
+
+\end{document}

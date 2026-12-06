@@ -40,3 +40,4 @@ exclude:
   - README.md
   - vendor
   - .claude
+  - cv
