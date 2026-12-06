@@ -41,6 +41,9 @@
    \prevdepth=\cv@depth\relax
    \addvspace{\cv@tail}}
 
+% Start a new page unless at least #1 of space is left (as in needspace.sty).
+\newcommand{\needspace}[1]{\par\vskip\z@\@plus#1\penalty-100\vskip\z@\@plus-#1\relax}
+
 % Gap between two entries in the same section.
 \newcommand{\entrygap}{\par\vspace{12pt}}
 
@@ -139,6 +142,14 @@ Advised by Ing. Isaac Kweku Boakye. Under review at IEEE VCC\par
 %--------------------------------------------------------------------------
 \cvsection{Research Experience}
 \begin{cventry}
+\lr{\textbf{Fatima Institute for Global AI Research}}{Remote}
+\lr{Predoctoral Research Fellow}{Dec 2026 -- Present}
+\begin{itemize}
+  \item \textbf{Research:} Pursue mentored, structured research toward doctoral study within a global community advancing inclusive, ethical, and impactful AI research.
+\end{itemize}
+\end{cventry}
+\entrygap
+\begin{cventry}
 \lr{\textbf{Kwame Nkrumah University of Science \& Technology}}{Kumasi, Ghana}
 \lr{Research and Teaching Assistant}{Oct 2026 -- Present}
 \begin{itemize}
@@ -178,6 +189,7 @@ Advised by Ing. Isaac Kweku Boakye. Under review at IEEE VCC\par
 \end{cventry}
 
 %--------------------------------------------------------------------------
+\needspace{8.5\baselineskip} % keep the heading and list on one page
 \cvsection{Skills}
 \begin{itemize}
   \item \textbf{Languages:} Python, Kotlin, MATLAB
