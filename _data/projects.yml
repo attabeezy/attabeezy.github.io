@@ -13,7 +13,7 @@
   code: https://github.com/attabeezy/seqcredit
 
 - title: IBN-LLM
-  image: /media/logos/knust.png
+  image: /media/logos/ieee.png
   stack: Mininet, Ryu SDN Controller, OpenRouter API
   note: Advised by Ing. Isaac Kweku Boakye. Under review at IEEE VCC.
   summary: LLM pipeline translating plain-English requests into flow rules across four SDN controllers (Ryu, ONOS, OpenDaylight, Floodlight), reaching 0.611–0.890 field-level soft-match with few-shot examples. A symbolic rule-conflict detector reached F1 0.976 on IBNBench with zero false positives.
