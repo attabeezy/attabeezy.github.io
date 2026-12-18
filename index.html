@@ -45,27 +45,6 @@ layout: default
 
 <hr>
 
-<a id="projects"></a>
-<h3>Research Projects</h3>
-
-{% for project in site.data.projects %}
-<div class="publication">
-  {% if project.image %}<img src="{{ project.image | relative_url }}" alt="" />{% endif %}
-  <p>
-    <b><a class="pub-title" href="{{ project.code }}">{{ project.title }}</a></b> <span class="stack">{{ project.stack }}</span>
-    <br>
-    <i>{{ project.note }}</i>
-    <br>
-    {{ project.summary }}
-    <br>
-    {% if project.code %}<a class="link" href="{{ project.code }}" style="background: #0E53A7;">Code</a>{% endif %}
-    {% if project.website %}<a class="link" href="{{ project.website }}" style="background: #d94801;">Website</a>{% endif %}
-  </p>
-</div>
-{% endfor %}
-
-<hr>
-
 <a id="experience"></a>
 <h3>Research Experience</h3>
 
