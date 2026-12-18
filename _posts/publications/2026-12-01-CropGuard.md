@@ -1,7 +1,7 @@
 ---
 layout: post
 title: On-Device Crop Disease Classification in Ghana via Dynamic-Range Quantization and Calibrated Abstention
-author: S.P. Nadutey, <u>B.E. Attabra</u>
+author: S.P. Nadutey, <b>B.E. Attabra</b>
 year: 2026
 journal: Deep Learning Indaba 2027 (Under Review)
 image: /media/logos/indaba.png

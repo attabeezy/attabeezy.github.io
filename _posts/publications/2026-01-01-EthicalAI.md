@@ -1,7 +1,7 @@
 ---
 layout: post
 title: A Tourist Guide to Ethical Artificial Intelligence Usage
-author: <u>B.E. Attabra</u>
+author: <b>B.E. Attabra</b>
 year: 2026
 journal: IEEE Potentials Magazine
 link: https://ieeexplore.ieee.org/document/11410581
