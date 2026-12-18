@@ -316,7 +316,7 @@ footer {
 @import "highlights";
 @import "svg-icons";
 
-.link {font-family:Arial, sans-serif;color: white ;opacity: 0.7;background: #666;padding: 2px 4px;font-size: 9pt;line-height: 18pt;border-radius: 4px; -moz-border-radius: 4px;-webkit-border-radius: 4px;transition: all 0.2s ease 0s;}
+.link {font-family:Arial, sans-serif;color: black ;font-weight: bold;opacity: 0.7;background: #666;padding: 2px 4px;font-size: 9pt;line-height: 18pt;border-radius: 4px; -moz-border-radius: 4px;-webkit-border-radius: 4px;transition: all 0.2s ease 0s;}
 
 .link:hover{opacity: 0.3}
 
@@ -400,5 +400,6 @@ footer {
 }
 
 a.link, a.link:hover {
-  color: white;
+  color: black;
+  font-weight: bold;
 }
