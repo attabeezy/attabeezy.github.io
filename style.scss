@@ -25,8 +25,8 @@ body {
 
 .container {
   margin: 0 auto;
-  max-width: 920px;
-  padding: 0 10px;
+  max-width: 1240px;
+  padding: 0 24px;
   width: 100%;
 }
 
@@ -350,7 +350,7 @@ footer {
   p {
     display: inline-block;
     vertical-align: top;
-    width: 60%;
+    width: calc(100% - 235px);
     margin: 0;
     padding: 0;
   }
@@ -366,8 +366,9 @@ footer {
 }
 
 .publication {
+  display: flex;
+  align-items: flex-start;
   padding-bottom: 10px;
-  padding-right: 20px;
   overflow: hidden;
 
   img {
@@ -381,18 +382,16 @@ footer {
     border-radius: 4px;
   }
 
-  p {
-    display: inline-block;
-    width: 79%;
-    font-size: 13px;
-    vertical-align: top;
-    margin: 0;
-    padding: 0;
+  img {
+    flex: 0 0 80px;
   }
 
-  // Entries without an image take the full width
-  > p:first-child {
-    width: 100%;
+  p {
+    flex: 1;
+    min-width: 0;
+    font-size: 13px;
+    margin: 0;
+    padding: 0;
   }
 }
 

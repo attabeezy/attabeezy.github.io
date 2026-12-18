@@ -22,7 +22,8 @@ layout: default
 <a id="publications"></a>
 <h3>Publications</h3>
 
-{% for publication in site.posts %}
+{% assign papers = site.posts | where: "type", "paper" | sort: "order" | reverse %}
+{% for publication in papers %}
   {% if publication.type == "paper" %}
   <div class="publication">
     <img src="{{ publication.image | default: '/media/dummywhite.jpg' | relative_url }}" alt="" />
