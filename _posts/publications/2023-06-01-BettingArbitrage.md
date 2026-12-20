@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "Mathematical Analysis of Multi-Outcome Sports Betting Arbitrage: A System of Equations Approach"
+title: "Mathematical Analysis of Multi-Outcome Arbitrage: A System of Equations Approach"
 author: <b>B.E. Attabra</b>
 year: 2023
 journal: ResearchGate preprint
