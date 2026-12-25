@@ -4,4 +4,4 @@ Personal website. Layout adapted from [alrojo/alrojo.github.io](https://github.c
 - Publications: `_posts/publications/` (one file per paper, `type: paper`)
 - Experience: `_data/experience.yml`
 - Links and profile info: `_config.yml`
-- CV: `cv/cv.tex`. Run `cv/build.sh` to rebuild it and update `beattabra_resume.pdf` (the `cv/` folder is excluded from the site).
+- CV: `cv/cv.tex`. Run `cv/build.sh` to rebuild it and update `beattabra_cv.pdf` (the `cv/` folder is excluded from the site).
